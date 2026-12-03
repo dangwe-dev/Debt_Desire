@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c24hr5lua8aqy"]
+
+[ext_resource type="PackedScene" uid="uid://catvbpwjxbybs" path="res://Game/Graphics/Assets/Environment/City_Base.glb" id="1_mdovt"]
+[ext_resource type="Texture2D" uid="uid://dsvhor2la34k7" path="res://Game/Graphics/Images/brewers_faaalls.png" id="2_6w54n"]
+[ext_resource type="PackedScene" uid="uid://bpeiqkq2pu2dv" path="res://Game/Scenes/World/City/Buildings/layer_05_residential_build_01.tscn" id="3_6w54n"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4x53c"]
+albedo_color = Color(0.6666995, 0.43041083, 0.29133803, 1)
+albedo_texture = ExtResource("2_6w54n")
+
+[node name="City_Base" unique_id=295304565 instance=ExtResource("1_mdovt")]
+
+[node name="City" parent="." index="0" unique_id=321859593]
+surface_material_override/0 = SubResource("StandardMaterial3D_4x53c")
+
+[node name="Layer_05_Residential_Build_01" parent="." index="1" unique_id=1238839279 instance=ExtResource("3_6w54n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77.87173, 4.9903154, -49.348923)
+
+[node name="Layer_05_Residential_Build_02" parent="." index="2" unique_id=908860243 instance=ExtResource("3_6w54n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.092001, 4.9903154, -49.348923)
+
+[node name="Layer_05_Residential_Build_03" parent="." index="3" unique_id=551099777 instance=ExtResource("3_6w54n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.772675, 4.9903154, -49.348923)
+
+[node name="Layer_05_Residential_Build_04" parent="." index="4" unique_id=1681894644 instance=ExtResource("3_6w54n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.41192, 4.9903154, -49.348923)

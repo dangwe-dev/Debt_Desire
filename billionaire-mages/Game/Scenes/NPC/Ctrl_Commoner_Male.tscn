@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://byiq4cs2mgrbd"]
+
+[ext_resource type="Script" uid="uid://beetrhtyw60wa" path="res://Game/Scripts/Temp/Mov.gd" id="1_2m8ef"]
+[ext_resource type="PackedScene" uid="uid://66r70xmyyyhx" path="res://Game/Scenes/NPC/Viz_commoner_male.tscn" id="1_mbe07"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jh2np"]
+
+[node name="CtrlCommoner" type="Node3D" unique_id=1658141277]
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1693965522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9200226, 0)
+script = ExtResource("1_2m8ef")
+sens_horizontal = 0.2
+sens_vertical = 0.2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1831444752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9857075, 0)
+shape = SubResource("CapsuleShape3D_jh2np")
+
+[node name="Commoner_Male" parent="Player" unique_id=1118471477 instance=ExtResource("1_mbe07")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Camera_Mount" type="Node3D" parent="Player" unique_id=733481915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7771345e-09, -0.29084992, -0.08896005)
+
+[node name="Camera3D" type="Camera3D" parent="Player/Camera_Mount" unique_id=788738369]
+transform = Transform3D(1, 0, 0, 0, 0.9895258, 0.14435619, 0, -0.14435619, 0.9895258, 0.5, 0.54, 2.72)
+fov = 61.7

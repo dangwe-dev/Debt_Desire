@@ -58,16 +58,42 @@ This title gives the holder the most coveted power in all of Victoria and that i
 - There is a 30% chance the Baron title gets assigned.
 - There must at least be 5 Barons at the start of every game.
 
-### Aristocratic title average
-If 1000 citizens
-Then 20 Aristocratic families most likely
-If 20 Aristocratic families
+## Title Distribution Probabilities
 
-- 2 Dukes
-- 3 Marquess
-- 4 Earls
-- 5 Viscounts
-- 6 Barons
+These figures represent the spawn rates for nobility titles. The more important the title, the less likely it is to spawn. Financial Imperators follow a different set of rules. (See [[Financial Imperators]])
+#### BASELINE TITLE PRESENCE
+
+| TITLES   | BASELINE                                |
+| -------- | --------------------------------------- |
+| DUKE     | 2                                       |
+| MARQUESS | 3                                       |
+| EARL     | 3                                       |
+| VISCOUNT | 4                                       |
+| BARON    | 5                                       |
+| TOTAL    | =={green}17 Titles<br>in <br>Baseline== |
+
+### <span style="color:rgb(250, 100, 255)">MINIMUM 1000 CITIZENS</span>
+
+| TITLES   | WEIGHT | AVERAGE<br>MEMBER<br>COUNT |
+| -------- | ------ | -------------------------- |
+| DUKE     | 10%    | 2                          |
+| MARQUESS | 15%    | 3                          |
+| EARL     | 20%    | 4                          |
+| VISCOUNT | 25%    | 5                          |
+| BARON    | 30%    | 6                          |
+| TOTAL    | 100%   | 20                         |
+
+
+### <span style="color:rgb(100, 200, 200)">MAXIMUM 1500 CITIZENS</span>
+
+| TITLES   | WEIGHT | AVERAGE<br>MEMBER<br>COUNT |
+| -------- | ------ | -------------------------- |
+| DUKE     | 10%    | 3                          |
+| MARQUESS | 15%    | 4.5                        |
+| EARL     | 20%    | 6                          |
+| VISCOUNT | 25%    | 7.5                        |
+| BARON    | 30%    | 9                          |
+| TOTAL    | 100%   | 30                         |
 
 # <span style="color:rgb(150, 255, 150)">Gentile Titles</span>
 

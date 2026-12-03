@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bpeiqkq2pu2dv"]
+
+[ext_resource type="PackedScene" uid="uid://dnelpbotor180" path="res://Game/Graphics/Assets/Environment/Buildings/Layer_05_Residential_Build_01.glb" id="1_kihd5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6ehs"]
+albedo_color = Color(0.6935832, 0.47227973, 0.4037231, 1)
+
+[node name="Layer_05_Residential_Build_01" unique_id=1238839279 instance=ExtResource("1_kihd5")]
+
+[node name="Building_Generator_001" parent="." index="2" unique_id=1581339560]
+surface_material_override/0 = SubResource("StandardMaterial3D_f6ehs")

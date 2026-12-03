@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d2yr8f2200jof"]
+
+[ext_resource type="Material" uid="uid://c8fltwg55h6t0" path="res://Game/Graphics/Shaders/World/SKY/Sky.tres" id="1_pspl0"]
+[ext_resource type="PackedScene" uid="uid://c24hr5lua8aqy" path="res://Game/Scenes/World/City/Land/city_base.tscn" id="2_pspl0"]
+[ext_resource type="PackedScene" uid="uid://byiq4cs2mgrbd" path="res://Game/Scenes/NPC/Ctrl_Commoner_Male.tscn" id="3_k2qxy"]
+
+[sub_resource type="Sky" id="Sky_pdxk3"]
+sky_material = ExtResource("1_pspl0")
+
+[sub_resource type="Environment" id="Environment_1g81b"]
+background_mode = 2
+sky = SubResource("Sky_pdxk3")
+ambient_light_color = Color(0.4403357, 0.44033572, 0.4403357, 1)
+
+[node name="Victoria" type="Node3D" unique_id=1320224407]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1428358885]
+transform = Transform3D(1, 0, 0, 0, 0.9909832, 0.13398619, 0, -0.13398619, 0.9909832, 0, 38.153927, 0)
+light_color = Color(0.64923304, 0.6560863, 0.7738782, 1)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=228941434]
+environment = SubResource("Environment_1g81b")
+
+[node name="City_Base" parent="." unique_id=295304565 instance=ExtResource("2_pspl0")]
+
+[node name="CtrlCommoner" parent="." unique_id=1658141277 instance=ExtResource("3_k2qxy")]
