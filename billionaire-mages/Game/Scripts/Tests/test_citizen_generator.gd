@@ -9,7 +9,7 @@ const CitizenGenerator = preload(
 
 const EXPECTED_CLASSES: Array[String] = [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
 	"Vagrant"
 ]
@@ -46,7 +46,7 @@ func _initialize() -> void:
 		{
 			"family_id": 11,
 			"origin": "Foreign",
-			"social_class": "Gentile",
+			"social_class": "Gentry",
 			"surname": "Beaumont",
 			"member_count": 2
 		},
@@ -194,7 +194,7 @@ func _initialize() -> void:
 		{
 			"family_id": 25,
 			"origin": "Foreign",
-			"social_class": "Gentile",
+			"social_class": "Gentry",
 			"surname": "Beaumont",
 			"member_count": 3
 		}

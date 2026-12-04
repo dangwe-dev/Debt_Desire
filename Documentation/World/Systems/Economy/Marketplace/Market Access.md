@@ -10,10 +10,10 @@
 | INDUSTRY         | COMMERCE SECTOR          |
 | ---------------- | ------------------------ |
 | Agriculture      | - Estates<br>- Factories |
-| Fish             | - Estates<br>- Factories |
+| Fishing          | - Estates<br>- Factories |
 | Mining           | - Estates<br>- Factories |
 | Forestry         | - Estates<br>- Factories |
-| Food             | - Estates<br>- Factories |
+| Food Processing  | - Estates<br>- Factories |
 | Textiles         | - Estates<br>- Factories |
 | Leather          | - Estates<br>- Factories |
 | Woodcraft        | - Estates<br>- Factories |

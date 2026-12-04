@@ -18,14 +18,14 @@ func _initialize() -> void:
 	# Separate surname registries for each origin.
 	var local_surnames: Dictionary = {
 		"Aristocrat": ["Shared"],
-		"Gentile": ["Shared", "LocalGentile"],
+		"Gentry": ["Shared", "LocalGentry"],
 		"Commoner": ["LocalCommoner"],
 		"Vagrant": ["LocalVagrant"]
 	}
 
 	var foreign_surnames: Dictionary = {
 	"Aristocrat": ["Shared"],
-	"Gentile": ["ForeignGentile"],
+	"Gentry": ["ForeignGentry"],
 	"Commoner": ["ForeignCommoner"],
 	"Vagrant": ["ForeignVagrant"]
 }
@@ -88,7 +88,7 @@ func _initialize() -> void:
 		)
 
 		_check(
-			not local_surnames["Gentile"].has("Shared"),
+			not local_surnames["Gentry"].has("Shared"),
 			"Local surname is removed from other class pools."
 		)
 
@@ -155,7 +155,7 @@ func _initialize() -> void:
 	var local_gentiles: Array[Dictionary] = (
 		generator.generate_families(
 			"Local",
-			"Gentile",
+			"Gentry",
 			[4],
 			local_surnames,
 			local_used,
@@ -165,7 +165,7 @@ func _initialize() -> void:
 
 	_check(
 		local_gentiles.size() == 1,
-		"Local Gentile family generated."
+		"Local Gentry family generated."
 	)
 
 	if local_gentiles.size() == 1:
@@ -178,8 +178,8 @@ func _initialize() -> void:
 		)
 
 		_check(
-			family["surname"] == "LocalGentile",
-			"Local Gentile receives an unused Local surname."
+			family["surname"] == "LocalGentry",
+			"Local Gentry receives an unused Local surname."
 		)
 
 		_check(
@@ -222,7 +222,7 @@ func _initialize() -> void:
 
 	var limited_surnames: Dictionary = {
 		"Aristocrat": ["OnlySurname"],
-		"Gentile": ["OnlySurname"],
+		"Gentry": ["OnlySurname"],
 		"Commoner": [],
 		"Vagrant": []
 	}

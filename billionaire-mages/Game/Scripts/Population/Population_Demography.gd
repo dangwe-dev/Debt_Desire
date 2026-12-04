@@ -14,7 +14,7 @@ const BASELINE_POPULATION: int = 1000
 const CLASS_WEIGHTS: Dictionary = {
 	
 	"Aristocrat": 0.135,
-	"Gentile": 0.140,
+	"Gentry": 0.140,
 	"Commoner": 0.504,
 	"Vagrant": 0.221
 }
@@ -22,13 +22,13 @@ const CLASS_WEIGHTS: Dictionary = {
 const ORIGIN_WEIGHTS: Dictionary = {
 	"Local": {
 		"Aristocrat": 0.926,
-		"Gentile": 0.893,
+		"Gentry": 0.893,
 		"Commoner": 0.881,
 		"Vagrant": 0.819
 	},
 	"Foreign": {
 		"Aristocrat": 0.074,
-		"Gentile": 0.107,
+		"Gentry": 0.107,
 		"Commoner": 0.119,
 		"Vagrant": 0.181
 	}
@@ -48,7 +48,7 @@ const FAMILY_SIZE_PROFILES: Dictionary = {
 						8: 10
 					}
 			},
-		"Gentile":
+		"Gentry":
 			{
 				"min_size": 4,
 				"weights":
@@ -102,7 +102,7 @@ const FAMILY_SIZE_PROFILES: Dictionary = {
 				5: 10
 			}
 		},
-		"Gentile": {
+		"Gentry": {
 			"min_size": 1,
 			"weights": {
 				1: 5,

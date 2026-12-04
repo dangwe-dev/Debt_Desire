@@ -56,7 +56,7 @@ The four social classes are:
 <span style="color:rgb(255, 50, 255)">[Aristocrats, Gentry, Middle Class, Underclass].</span>
 
 This translates to:
-<span style="color:rgb(255, 50, 255)">[Aristocrat, Gentiles, Commoners, Vagrants].</span>
+<span style="color:rgb(255, 50, 255)">[Aristocrat, Gentry, Commoners, Vagrants].</span>
 
 
 

@@ -16,7 +16,7 @@ func _initialize() -> void:
 
 	var families: Array[Dictionary] = [
 		{"family_id": 10, "social_class": "Aristocrat"},
-		{"family_id": 20, "social_class": "Gentile"},
+		{"family_id": 20, "social_class": "Gentry"},
 		{"family_id": 30, "social_class": "Commoner"},
 		{"family_id": 40, "social_class": "Vagrant"}
 	]

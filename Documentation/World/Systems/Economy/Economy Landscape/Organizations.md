@@ -15,7 +15,7 @@ To create a commercial corporation, the company must receive a permit issued by 
 
 ## CO-Operatives
 
-(Note to self co-ops exist to profit from the transfer of goods.)
+"CO-Operatives", mainly exist as transportation/shipping businesses. They profit from the movements of products from one company to another. In the case of co-operatives, the organization is not one to own assets. The co-operatives also The individuals in charge are the ones who can own.
 
 
 ## Chartered Firms

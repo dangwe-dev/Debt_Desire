@@ -13,7 +13,7 @@ Firstly there must be a head of the family within every family. The head of the 
 ##### When the both rules have been applied, there might still be two members of the same sex within an age group. This case requires the system to pick the citizen with the lowest "citizen_ID" meaning the citizen generated first.
 
 
-### Aristocrats & Gentiles
+### Aristocrats & Gentry
 
 #### Head Assignment
 For the upper classes of Victoria, the probabilities favor elders and males.

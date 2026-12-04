@@ -6,7 +6,7 @@ The population composition in Victoria follows a suite of average numbers who re
 The average members per family, are constant weights used across the demography to group citizens into families.
 The same logic is applied to the locals as well as the foreigners in Victoria.
 
-# Aristocrats & Gentry/Gentiles
+# Aristocrats & Gentry/Gentry
 
 ## **LOCALS**
 ## <span style="color:rgb(250, 100, 255)">MINIMUM 4 FAMILY Members</span>  

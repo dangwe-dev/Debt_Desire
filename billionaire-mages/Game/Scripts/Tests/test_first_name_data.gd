@@ -15,7 +15,7 @@ const EXPECTED_SEXES: Array[String] = [
 
 const EXPECTED_CLASSES: Array[String] = [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
     "Vagrant"
 ]

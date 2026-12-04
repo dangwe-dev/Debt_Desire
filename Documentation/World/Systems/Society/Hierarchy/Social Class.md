@@ -13,7 +13,7 @@ To be considered an "Upper class" citizen, you must have a certain amount of inc
 Aristocrats are upper class members with nobility titles. A nobility title in Victoria affects the entire family but they don't give their power to every member of that family. Only the title holder gets to benefit from the privileges. Nevertheless it does give perks and access to every family member without giving them the ability to brandish the power that comes with the title. Aristocrats are the members of Victoria who are the hardest to access and to befriend. They have very low tolerance and very high maintenance. On top of all of that they are snobs. If you don't have the proper attire and accessories, its going to be very hard to engage with an Aristocrat.
 
 
-## The Gentiles
+## The Gentry
 The Gentry, are upper class members without nobility titles. This sub class of upper society owns a portion of Commercial Corporations in Victoria, most of the Chartered Firms and contains some partnerships. Gentry families can be very rich and still accessible. Their goal is to get a nobility title following the social climbing environment of Victoria. With money and title in mind, they are more likely to engage with regular people who can benefit them. Though appearances still count for something they are more lenient when it comes to dealing with lower class people.
 
 

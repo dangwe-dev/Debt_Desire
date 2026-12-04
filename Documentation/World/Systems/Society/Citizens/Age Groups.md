@@ -27,7 +27,7 @@ Children are limited in the amount of titles they can hold.
 #### These rules are compounded. So every family above 3 will get two adults if the family member count stops at 4 than additionally you will get at least one member from one of the other age groups and so on and so forth.
 
 
-## Aristocrats & Gentiles
+## Aristocrats & Gentry
 ### Upper Class Age Group Rules
 
 - Every aristocratic and gentile family of 2 or more must have at least 1 elder per family at the start of every game. This rule changes the family dynamics of the upper classes and are added to the general age group rules.
@@ -56,7 +56,7 @@ Commoners and vagrants do not have absolute age group requirements outside of th
 Spawn rates are applied after the 
 "General Age Group Rules" and "Upper Class Age Group Rules".
 
-## Aristocrats & Gentiles
+## Aristocrats & Gentry
 
 ### General Spawn Rates
 

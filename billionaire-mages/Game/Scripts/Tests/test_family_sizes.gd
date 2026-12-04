@@ -27,7 +27,7 @@ func _initialize() -> void:
 
 	var expected_classes: Dictionary = {
 		"Aristocrat": 135,
-		"Gentile": 140,
+		"Gentry": 140,
 		"Commoner": 504,
 		"Vagrant": 221
 	}
@@ -57,7 +57,7 @@ func _initialize() -> void:
 
 	var expected_origins: Dictionary = {
 		"Aristocrat": {"Local": 125, "Foreign": 10},
-		"Gentile": {"Local": 125, "Foreign": 15},
+		"Gentry": {"Local": 125, "Foreign": 15},
 		"Commoner": {"Local": 444, "Foreign": 60},
 		"Vagrant": {"Local": 180, "Foreign": 41}
 	}
@@ -167,20 +167,20 @@ func _initialize() -> void:
 		tests_failed += 1
 
 
-	# TEST 5: One-member Foreign Gentile family.
+	# TEST 5: One-member Foreign Gentry family.
 
 	singleton_family = demography.generate_family_sizes(
 		"Foreign",
-		"Gentile",
+		"Gentry",
 		1
 	)
 
 	if singleton_family == [1]:
-		print("PASSED: One-member Foreign Gentile family.")
+		print("PASSED: One-member Foreign Gentry family.")
 		tests_passed += 1
 	else:
 		print(
-			"FAILED: One-member Foreign Gentile family: ",
+			"FAILED: One-member Foreign Gentry family: ",
 			singleton_family
 		)
 		tests_failed += 1

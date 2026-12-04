@@ -34,7 +34,7 @@ const EXPECTED_ORIGINS: Array[String] = [
 
 const EXPECTED_CLASSES: Array[String] = [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
 	"Vagrant"
 ]

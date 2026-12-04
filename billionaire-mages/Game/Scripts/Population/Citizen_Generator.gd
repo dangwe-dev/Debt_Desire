@@ -5,7 +5,7 @@ class_name Citizen_Generator
 
 const EXPECTED_CLASSES: Array[String] = [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
 	"Vagrant"
 ]

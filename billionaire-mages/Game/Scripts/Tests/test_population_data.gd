@@ -36,7 +36,7 @@ func _initialize() -> void:
 
 	var expected_classes: Array[String] = [
 		"Aristocrat",
-		"Gentile",
+		"Gentry",
 		"Commoner",
 		"Vagrant"
 	]
@@ -84,9 +84,9 @@ func _initialize() -> void:
 	if (
 		surnames.has("Local")
 		and surnames.has("Foreign")
-		and surnames["Local"].has("Gentile")
+		and surnames["Local"].has("Gentry")
 		and surnames["Foreign"].has("Aristocrat")
-		and surnames["Local"]["Gentile"].has("Vanderbilt")
+		and surnames["Local"]["Gentry"].has("Vanderbilt")
 		and surnames["Foreign"]["Aristocrat"].has("Vanderbilt")
 	):
 

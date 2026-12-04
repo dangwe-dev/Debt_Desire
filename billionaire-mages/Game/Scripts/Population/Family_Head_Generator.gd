@@ -9,7 +9,7 @@ const AGE_GROUP_WEIGHTS := {
 		"Teenager": 10.0,
 		"Child": 0.0
 	},
-	"Gentile": {
+	"Gentry": {
 		"Elder": 70.0,
 		"Adult": 20.0,
 		"Teenager": 10.0,
@@ -34,7 +34,7 @@ const SEX_WEIGHTS := {
 		"male": 70.0,
 		"female": 30.0
 	},
-	"Gentile": {
+	"Gentry": {
 		"male": 70.0,
 		"female": 30.0
 	},

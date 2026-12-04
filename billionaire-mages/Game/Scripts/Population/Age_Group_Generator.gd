@@ -11,12 +11,12 @@ const AGE_GROUPS := [
 
 const UPPER_CLASSES := [
 	"Aristocrat",
-	"Gentile"
+	"Gentry"
 ]
 
 const VALID_CLASSES := [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
 	"Vagrant"
 ]
@@ -28,7 +28,7 @@ const GENERAL_WEIGHTS := {
 		"Teenager": 25.0,
 		"Child": 25.0
 	},
-	"Gentile": {
+	"Gentry": {
 		"Elder": 10.0,
 		"Adult": 40.0,
 		"Teenager": 25.0,
@@ -53,7 +53,7 @@ const NON_ADULT_WEIGHTS := {
 		"Teenager": 40.0,
 		"Child": 30.0
 	},
-	"Gentile": {
+	"Gentry": {
 		"Elder": 30.0,
 		"Teenager": 40.0,
 		"Child": 30.0

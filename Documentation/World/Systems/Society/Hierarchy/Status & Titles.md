@@ -13,7 +13,7 @@ In addition to being a element allowing the player to predict behavior, titles a
 
 ## Aristocrat
 
-## Gentiles
+## Gentry
 
 ## Commoner
 
@@ -94,7 +94,7 @@ These figures represent the spawn rates for nobility titles. The more important 
 | BARON    | 30%    | 9                          |
 | TOTAL    | 100%   | 30                         |
 
-# <span style="color:rgb(150, 255, 150)">Gentile Titles</span>
+# <span style="color:rgb(150, 255, 150)">Gentry Titles</span>
 
 
 ## <span style="color:rgb(150, 255, 150)">Banker</span>

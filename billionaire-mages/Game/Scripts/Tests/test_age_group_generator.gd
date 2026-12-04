@@ -7,7 +7,7 @@ const AgeGroupGenerator = preload(
 
 const SOCIAL_CLASSES: Array[String] = [
 	"Aristocrat",
-	"Gentile",
+	"Gentry",
 	"Commoner",
 	"Vagrant"
 ]
@@ -129,7 +129,7 @@ func _check_age_rules(
 				"%s size 1: member is Adult" % social_class
 			)
 
-		if social_class in ["Aristocrat", "Gentile"]:
+		if social_class in ["Aristocrat", "Gentry"]:
 			if member_count == 2:
 				_check(
 					age_counts.get("Elder", 0) >= 1,
