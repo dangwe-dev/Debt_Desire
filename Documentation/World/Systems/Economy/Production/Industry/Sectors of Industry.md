@@ -14,7 +14,7 @@ These groups will later be used to facilitate relationships between the differen
 
 ## Market Goods Sector
 
-- Food
+- Food Processing
 - Textiles
 - Leather
 - Woodcraft

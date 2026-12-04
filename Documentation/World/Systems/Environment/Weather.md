@@ -1,6 +1,6 @@
 [[Estates]]
 
-The weather conditions in Victoria, change with every day the city experiences. Weather, has a part to play in the game. It is the main deciding factor driving the production on lands. Every weather condition has a different effect on the lands in Victoria affecting their production capacity. So in addition to being an aesthetically pleasing visual effect, the weather in Victoria can serve as an indicator to which businesses are going to boom in the city's stock market.
+The weather conditions in Victoria, change with every day the city experiences. Weather, has a part to play in the game. It is the main deciding factor driving the varying outputs of biomes. Every weather condition has a different effect on the biomes in Victoria affecting their output values. So in addition to being an aesthetically pleasing visual effect, the weather in Victoria can serve as an indicator to which businesses are going to boom in the city's stock market.
 
 # Atmospheric Conditions
 

@@ -4,6 +4,10 @@
 
 # Roles
 
+### Producers
+
+
+
 ### Suppliers
 
 The suppliers are the industries who create something another industry relies upon to function properly. Suppliers are at the basis of the marketplace. Without them nothing is moving. The major "Sectors of Industry" with supplier businesses are; [Primary Sector, Market Goods Sector, Manufacturing Sector, Transformation Sector, Logistics Sector, Energy Secot].
@@ -30,32 +34,32 @@ Services are also physically present in game only you don't interact with the lo
 
 
 
-| INDUSTRY             | OWNERS                                                                                   | FUNCTION                                                   |
-| -------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| Agriculture          | - Co-Operatives                                                                          | - Supplier<br>- Manufacturer                               |
-| Fish                 | - Co-Operatives                                                                          | - Supplier<br>- Manufacturer                               |
-| Mining               | - Co-Operatives<br>- House Corporations                                                  | - Supplier<br>- Manufacturer                               |
-| Forestry             | - Co-Operatives<br>- House Corporations                                                  | - Supplier<br>- Manufacturer                               |
-| <br>Food             | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Manufacturor<br>- Distributor<br>- Service               |
-| <br>Textiles         | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Manufacturer<br>- Distributor                            |
-| <br>Leather          | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Manufacturer<br>- Distributor                            |
-| <br>Woodcraft        | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Stone Craft      | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Paper & Printing | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Glass            | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Manufacturer<br>- Distributor                            |
-| <br>Ceramics         | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Manufacturer<br>- Distributor                            |
-| <br>Magic Tools      | - House Corporations<br>- Commercial Corporations<br>- Partnerships                      | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Metals           | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Steel            | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor              |
-| <br>Machinery        | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor              |
-| Armory               | - House Corporations                                                                     | - Supplier<br>- Manufacturer<br>- Distributor              |
-| Chemicals            | - House Corporations<br>- Commercial Corporations                                        | - Supplier<br>- Manufacturer<br>- Distributor              |
-| Medicine             | - House Corporations<br>- Commercial Corporations                                        | - Supplier<br>- Manufacturer<br>- Distributor              |
-| Construction         | - House Corporations<br>- Commercial Corporations                                        | - Service                                                  |
-| Utilities            | - House Corporations<br>- Commercial Corporations                                        | - Service                                                  |
-| <br>Fuel             | <br>- House Corporations                                                                 | - Supplier<br>- Manufacturer<br>- Distributor<br>- Service |
-| Transport            | - Chartered Firms<br>- Partnerships                                                      | - Manufacturor<br>- Distributor<br>- Service               |
-| Imports              | - Commercial Corporations<br>- Partnerships                                              | - Supplier<br>- Distributor                                |
+| INDUSTRY             | OWNERS                                                                                   | FUNCTION                                                                 |
+| -------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Agriculture          | - Co-Operatives                                                                          | - Producer<br>- Supplier<br>- Manufacturer                               |
+| Fishing              | - Co-Operatives                                                                          | - Producer<br>- Supplier<br>- Manufacturer                               |
+| Mining               | - Co-Operatives<br>- House Corporations                                                  | - Producer<br>- Supplier<br>- Manufacturer                               |
+| Forestry             | - Co-Operatives<br>- House Corporations                                                  | - Producer<br>- Supplier<br>- Manufacturer                               |
+| <br>Food Processing  | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Producer<br>- Manufacturor<br>- Distributor<br>- Service               |
+| <br>Textiles         | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Producer<br>- Manufacturer<br>- Distributor                            |
+| <br>Leather          | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Producer<br>- Manufacturer<br>- Distributor                            |
+| <br>Woodcraft        | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| <br>Stone Craft      | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| <br>Paper & Printing | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| <br>Glass            | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Producer<br>- Manufacturer<br>- Distributor                            |
+| <br>Ceramics         | - House Corporations<br>- Commercial Corporations<br>- Chartered Firms<br>- Partnerships | - Producer<br>- Manufacturer<br>- Distributor                            |
+| <br>Magic Tools      | - House Corporations<br>- Commercial Corporations<br>- Partnerships                      | - Producer<br>- Supplier<br>- Manufacturer<br>- Distributor              |
+| <br>Metals           | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Producer<br>- Supplier<br>- Manufacturer<br>- Distributor              |
+| <br>Steel            | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| <br>Machinery        | - Commercial Corporations<br>- Chartered Firms<br>- Partnerships                         | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| Armory               | - House Corporations                                                                     | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| Chemicals            | - House Corporations<br>- Commercial Corporations                                        | - Producer<br>- Supplier<br>- Manufacturer<br>- Distributor              |
+| Medicine             | - House Corporations<br>- Commercial Corporations                                        | - Supplier<br>- Manufacturer<br>- Distributor                            |
+| Construction         | - House Corporations<br>- Commercial Corporations                                        | - Service                                                                |
+| Utilities            | - House Corporations<br>- Commercial Corporations                                        | - Service                                                                |
+| <br>Fuel             | <br>- House Corporations                                                                 | - Producer<br>- Supplier<br>- Manufacturer<br>- Distributor<br>- Service |
+| Transportation       | - Chartered Firms<br>- Partnerships                                                      | - Manufacturor<br>- Distributor<br>- Service                             |
+| Imports              | - Commercial Corporations<br>- Partnerships                                              | - Supplier<br>- Distributor                                              |
 
 
 

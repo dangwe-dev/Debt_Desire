@@ -15,28 +15,67 @@ The Biome types are;
 
 ### Fields
 
-Fields are lands with wide meadows and extensive agricultural acreage. Fields are lands mainly used for agricultural purposes.
+This biome represents wide meadows and extensive agricultural acreage. Fields are mainly used for agricultural purposes. Hence its industry obligations point to industries who rely on agricultural products.
+
+#### Fields Industry Obligations
+
+##### - Agriculture
+##### - Food Processing
+##### - Textiles
+##### - Chemicals
+
 
 ### Pastures
 
-Lands with vast amounts of pastures are mostly used to breed animals and for farming.
+This biome,is mostly used to breed animals and for farming. So its industry obligations have to do with industries relying on animal products.
+
+#### Pastures Industry Obligations
+
+##### - Food Processing
+##### - Leather
+
 
 ### Forests
 
-Forests are a great source of foods, fruits and a variety of plants but mainly they provide wood.
+Forests are a great source of foods, fruits and a variety of plants but mainly they provide wood. The forest biome's industry obligations are straight forward. They point to wood productions and food.
+
+#### Forests Industry Obligations
+##### - Food Processing
+##### - Forestry
+
 
 ### Highlands
 
-Highlands are mountain like regions where mining and excavating takes place.
+This biome is the backbone of Victorian economy. Its mountain like regions where mining and excavating takes place aliment the energy sector and this sector is the sector in which the player operates. Furthermore Highlands are the biomes with the most financial success overall. The basin in which the city is located implies heavy amounts of mines.
+
+#### Highlands Industry Obligations
+
+##### - Mining
+##### - Metals
+##### - Chemicals
+
 
 ### Waters
 
-These lands, are where the fishing and diving takes place.
+This biome, is where the fishing and diving takes place. The biome contains water and sand and so the industry obligations linear in logic
+
+#### Waters Industry Obligations
+
+##### - Fish
+##### - Glass
+
 
 ### Wetlands
 
-Wet lands are home to minerals and other resources you can find in humid lands.
+This biome is home to minerals and other resources you can find in humid lands.
 
+#### Wetlands Industry Obligations
+
+##### - Ceramics
+##### - Mining
+##### - Metals
+##### - Fish
+##### - Food Processing
 
 
 # Biome Distribution
@@ -52,7 +91,7 @@ This way all biomes are present at the start of the game with higher titles bein
 
 As Estates are generated, the first biome selected for a given estate depends on the biome minimum requirements. The system as a whole respects a value representing the minimum required biomes active at the beginning of the game.  This ensures every biome is selected equally on first selection only. The result of that system is the first biome slot will check the minimum requirement for biomes and fulfill one. Then the other four slots will be filled. Onto the next estate the first slot will again check for minimum requirements only this time they will be more complete. The first slot again fills up the first slot by looking at the minimum biome requirements. Biome instancing weights are always being used to select which biome fills the slot whether we are dealing with minimum requirements or random biome selection after having checked the first slot.
 
-
+ 
 
  
 ### Biome Minimum Requirements

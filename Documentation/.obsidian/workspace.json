@@ -28,12 +28,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Society/Citizens/Behavior.md",
+                "file": "World/Systems/Economy/Banking/Quality Values.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Behavior"
+              "title": "Quality Values"
             }
           },
           {
@@ -65,17 +65,20 @@
             }
           },
           {
-            "id": "456df2cb4423508d",
+            "id": "4de47a054d69ae05",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "World/Systems/Economy/Banking/Ratings.md",
-                "mode": "source",
-                "source": false
+                "file": "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
+                "viewState": {
+                  "x": 463.66389475324667,
+                  "y": -527.3600521349359,
+                  "zoom": -0.9649665623986907
+                }
               },
-              "icon": "lucide-file",
-              "title": "Ratings"
+              "icon": "lucide-layout-dashboard",
+              "title": "Commodity Dependencies"
             }
           },
           {
@@ -84,16 +87,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Society/Hierarchy/Status & Titles.md",
+                "file": "World/Systems/Economy/Production/Industry/Sectors of Industry.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Status & Titles"
+              "title": "Sectors of Industry"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       },
       {
         "id": "936659d519d44bb0",
@@ -106,12 +109,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Economy/Production/Resources/Biomes.md",
+                "file": "World/Systems/Economy/Production/Industry/Functions of Industry.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Biomes"
+              "title": "Functions of Industry"
+            }
+          },
+          {
+            "id": "456df2cb4423508d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World/Systems/Economy/Production/Industry/Functions of Industry.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Functions of Industry"
             }
           },
           {
@@ -120,12 +137,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Economy/Marketplace/Market Access.md",
+                "file": "World/Systems/Economy/FLOW/Industry Obligations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Market Access"
+              "title": "Industry Obligations"
             }
           },
           {
@@ -169,26 +186,9 @@
               "icon": "lucide-file",
               "title": "Organizations"
             }
-          },
-          {
-            "id": "4de47a054d69ae05",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
-                "viewState": {
-                  "x": 545.6489007442681,
-                  "y": -757.0473972692674,
-                  "zoom": -0.9649665623986907
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Commodity Dependencies"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -353,37 +353,36 @@
       "bases:Create new base": false
     }
   },
-  "active": "456df2cb4423508d",
+  "active": "1bb0c1f7aa84e215",
   "lastOpenFiles": [
-    "World/Systems/Economy/Economy Landscape/Organizations.md",
+    "World/Systems/Economy/Banking/Quality Values.md",
+    "World/Systems/Economy/FLOW/Industry Obligations.md",
     "World/Systems/Economy/Production/Resources/Biomes.md",
-    "World/Systems/Economy/Banking/Ratings.md",
-    "World/Systems/Economy/Production/Resources/Estate Capacity.md",
-    "World/Systems/Economy/Production/Resources/Estates.md",
-    "World/Systems/Economy/Production/Resources/Factories.md",
-    "World/Systems/Society/Hierarchy/Status & Titles.md",
-    "World/Systems/Economy/Production/X_Dollar Map.canvas",
-    "World/Systems/Society/Hierarchy/Financial Imperators.md",
     "World/Systems/Economy/Marketplace/Market Access.md",
-    "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
-    "World/Systems/Economy/FLOW/Flow of Currency.md",
+    "World/Systems/Economy/Production/Industry/Sectors of Industry.md",
     "World/Systems/Economy/Production/Industry/Industry List.md",
-    "World/Systems/Economy/FLOW/Supply.md",
     "World/Systems/Economy/Production/Industry/Functions of Industry.md",
+    "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
+    "World/Systems/Economy/Banking/Ratings.md",
+    "World/Systems/Society/Citizens/Behavior.md",
+    "World/WorldBuilding/Victorian Society.md",
+    "World/Systems/Society/Hierarchy/Status & Titles.md",
+    "World/Systems/Economy/Economy Landscape/Organizations.md",
+    "World/Systems/Economy/Production/X_Dollar Map.canvas",
+    "World/Systems/Environment/Weather.md",
+    "World/Systems/Economy/Production/Resources/Estates.md",
+    "World/Systems/Economy/Marketplace/Economic Stratification.md",
+    "World/Systems/Economy/Production/Resources/Factories.md",
+    "World/Systems/Society/Hierarchy/Financial Imperators.md",
+    "World/Systems/Economy/FLOW/Flow of Currency.md",
     "World/Systems/Society/Demography/Population Composition.md",
     "World/WorldBuilding/Victoria.md",
     "World/Systems/Society/Citizens/Citizen Profiles.md",
     "World/Systems/Environment/Weather Impact.md",
-    "World/Systems/Environment/Weather.md",
     "Untitled.canvas",
     "World/Systems/Society/Hierarchy/Social Class.md",
-    "World/Systems/Economy/Production/Industry/Sectors of Industry.md",
-    "World/Systems/Society/Citizens/Behavior.md",
     "World/Systems/Society/Citizens/Relationships.md",
     "World/Systems/Economy/Entities/Named Infrastructures.md",
-    "World/Systems/Economy/Banking/Assets.md",
-    "World/Systems/Economy/Entities/Public Venues.md",
-    "World/Systems/Economy/Entities/Institutions.md",
     "download (13).jpg",
     "World/Concept/References",
     "World/Generation",
