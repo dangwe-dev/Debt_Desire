@@ -30,7 +30,7 @@ Children are limited in the amount of titles they can hold.
 ## Aristocrats & Gentry
 ### Upper Class Age Group Rules
 
-- Every aristocratic and gentile family of 2 or more must have at least 1 elder per family at the start of every game. This rule changes the family dynamics of the upper classes and are added to the general age group rules.
+- Every aristocratic and gentry family of 2 or more must have at least 1 elder per family at the start of every game. This rule changes the family dynamics of the upper classes and are added to the general age group rules.
   
 - The family of "2" rule in the "General Age Group Rules" is replaced by the "Upper Class Age Group Rule" for "2". 
   Meaning for upper class people a family of 2 can be 
@@ -40,11 +40,11 @@ Children are limited in the amount of titles they can hold.
   [Elder + Teenager],  
   [Elder + Child].
   
-- Every aristocratic and gentile family of 3 or more must have at least one adult.
+- Every aristocratic and gentry family of 3 or more must have at least one adult.
   
   [Elder + Random + Adult]
   
-- Every aristocratic and gentile family of 4 or more must have at least 1 male and 1 female.
+- Every aristocratic and gentry family of 4 or more must have at least 1 male and 1 female.
   
   
 ## Commoners & Vagrants

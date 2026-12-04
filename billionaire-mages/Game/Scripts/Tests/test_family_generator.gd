@@ -152,7 +152,7 @@ func _initialize() -> void:
 	# It must not reuse the Local Aristocrat surname.
 	# --------------------------------------------------
 
-	var local_gentiles: Array[Dictionary] = (
+	var local_gentry: Array[Dictionary] = (
 		generator.generate_families(
 			"Local",
 			"Gentry",
@@ -164,13 +164,13 @@ func _initialize() -> void:
 	)
 
 	_check(
-		local_gentiles.size() == 1,
+		local_gentry.size() == 1,
 		"Local Gentry family generated."
 	)
 
-	if local_gentiles.size() == 1:
+	if local_gentry.size() == 1:
 
-		var family: Dictionary = local_gentiles[0]
+		var family: Dictionary = local_gentry[0]
 
 		_check(
 			family["family_id"] == 2,
