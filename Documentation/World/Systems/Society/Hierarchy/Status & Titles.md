@@ -141,6 +141,9 @@ Soldiers function in the exact same way debt collectors do only they target crim
 
 The Civil Servant title refers to all characters working in public venues such as, the museum and the libraries.
 
+## <span style="color:rgb(255, 230, 100)">Merchant</span>
+
+
 
 ## <span style="color:rgb(255, 230, 100)">Workers</span>
 

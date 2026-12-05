@@ -14,7 +14,7 @@ Aristocrats are upper class members with nobility titles. A nobility title in Vi
 
 
 ## The Gentry
-The Gentry, are upper class members without nobility titles. This sub class of upper society owns a portion of Commercial Corporations in Victoria, most of the Chartered Firms and contains some partnerships. Gentry families can be very rich and still accessible. Their goal is to get a nobility title following the social climbing environment of Victoria. With money and title in mind, they are more likely to engage with regular people who can benefit them. Though appearances still count for something they are more lenient when it comes to dealing with lower class people.
+The Gentry are upper class members without nobility titles. This sub class of upper society owns a portion of Commercial Corporations in Victoria, most of the Chartered Firms and contains some partnerships. Gentry families can be very rich and still accessible. Their goal is to get a nobility title following the social climbing environment of Victoria. With money and title in mind, they are more likely to engage with regular people who can benefit them. Though appearances still count for something they are more lenient when it comes to dealing with lower class people.
 
 
 
