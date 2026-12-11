@@ -143,12 +143,18 @@ The Civil Servant title refers to all characters working in public venues such a
 
 ## <span style="color:rgb(255, 230, 100)">Merchant</span>
 
+The Merchant title is given to any Victorian Citizen who works for a market, or a store. Whoever sells consumer goods is a merchant.
 
 
-## <span style="color:rgb(255, 230, 100)">Workers</span>
+## <span style="color:rgb(255, 230, 100)">Trades Worker</span>
 
-Workers, are employees of businesses found all over Victoria. Commercial and public venues.
-Victorians working in markets, workshops, stores, restaurants, the theatre, bars, hostels, the parks etc.
+The Trade Workers title is given to all employees of workshops. Whether its wood, stone or any sort of craft their brand is Trade Worker. 
+
+
+## <span style="color:rgb(255, 230, 100)">Employee</span>
+
+The Employee title is given to those who work for businesses found all over Victoria. Commercial and public venues.
+Victorians working in restaurants, the theatre, bars, hostels, the parks etc.
 
 
 

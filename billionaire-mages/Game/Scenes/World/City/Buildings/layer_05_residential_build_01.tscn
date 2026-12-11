@@ -2,10 +2,20 @@
 
 [ext_resource type="PackedScene" uid="uid://dnelpbotor180" path="res://Game/Graphics/Assets/Environment/Buildings/Layer_05_Residential_Build_01.glb" id="1_kihd5"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f6ehs"]
-albedo_color = Color(0.6935832, 0.47227973, 0.4037231, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ftwf"]
+albedo_color = Color(0.761099, 0.71182585, 0.53147167, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y6gqt"]
+albedo_color = Color(0, 0.21980658, 0.46793896, 1)
 
 [node name="Layer_05_Residential_Build_01" unique_id=1238839279 instance=ExtResource("1_kihd5")]
 
-[node name="Building_Generator_001" parent="." index="2" unique_id=1581339560]
-surface_material_override/0 = SubResource("StandardMaterial3D_f6ehs")
+[node name="entry" parent="Gentile_Residence_01" parent_id_path=PackedInt32Array(1216365551) index="0" unique_id=1377789273]
+visible = false
+
+[node name="Gentile_Residence_01" parent="Gentile_Residence_01" parent_id_path=PackedInt32Array(1216365551) index="2" unique_id=1587553575]
+visible = false
+
+[node name="Gentile_Residence_01_Viz" parent="Gentile_Residence_01" parent_id_path=PackedInt32Array(1216365551) index="3" unique_id=35905044]
+surface_material_override/0 = SubResource("StandardMaterial3D_1ftwf")
+surface_material_override/2 = SubResource("StandardMaterial3D_y6gqt")

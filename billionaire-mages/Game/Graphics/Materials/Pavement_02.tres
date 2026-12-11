@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cj11ct0vxkfwm"]
+
+[ext_resource type="Texture2D" uid="uid://boqkrtmar2npk" path="res://Game/Graphics/Materials/Pavement_02/Pavement_02_BaseColor-2048x2048.png" id="1_tnirf"]
+[ext_resource type="Texture2D" uid="uid://b54ixnt7at0j3" path="res://Game/Graphics/Materials/Pavement_02/Pavement_02_AmbientOcclusion-2048x2048.png" id="2_x60jk"]
+[ext_resource type="Texture2D" uid="uid://d4nn1dib1qs4s" path="res://Game/Graphics/Materials/Pavement_02/Pavement_02_Normal-2048x2048.png" id="3_26wty"]
+[ext_resource type="Texture2D" uid="uid://bqbtow44rjns8" path="res://Game/Graphics/Materials/Pavement_02/Pavement_02_Roughness-2048x2048.png" id="4_o68sh"]
+
+[resource]
+albedo_texture = ExtResource("1_tnirf")
+roughness_texture = ExtResource("4_o68sh")
+normal_enabled = true
+normal_texture = ExtResource("3_26wty")
+ao_enabled = true
+ao_texture = ExtResource("2_x60jk")
+uv1_scale = Vector3(32, 32, 32)

@@ -28,3 +28,4 @@
 | The Academy                  | 1      |
 | Law Enforcement <br>Barracks | 3      |
 | The Newsroom                 | 1      |
+|                              |        |

@@ -11,7 +11,7 @@
 
 [resource]
 shader = ExtResource("1_gra1t")
-shader_parameter/Time_of_Day = 0.445
+shader_parameter/Time_of_Day = 0.545
 shader_parameter/Dawn_Nascent = Color(0.7921413, 0.5013024, 0.7946835, 1)
 shader_parameter/Day_Nascent = Color(0.40141344, 0.8807992, 0.95043236, 1)
 shader_parameter/Sunset_Nascent = Color(0.7796388, 0, 0.167303, 1)
