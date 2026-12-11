@@ -97,18 +97,16 @@ These figures represent the spawn rates for nobility titles. The more important 
 # <span style="color:rgb(150, 255, 150)">Gentry Titles</span>
 
 
+## <span style="color:rgb(150, 255, 150)">Executives</span>
+
+Executives are Victorians who have access to the assembly locals. They are people with high positions of power within their own industries and businesses. Sometimes business owners sometimes shareholders.
+
+
 ## <span style="color:rgb(150, 255, 150)">Banker</span>
 
 Bankers are titles given to Victorian working in the banks. Bankers can give out loans to the players and help them settle all financial needs.
 Bankers can belong to the middle class or be gentry folk. The difference between the two types of bankers is the quality and reach of the service they give.
 
-## <span style="color:rgb(150, 255, 150)">Executives</span>
-
-Executives are Victorians who have access to the assembly locals. They are people with high positions of power within their own industries and businesses. Sometimes business owners sometimes shareholders.
-
-## <span style="color:rgb(150, 255, 150)">Business Owner</span>
-
-Business owners differ from executive in a simple way, they do not have access to the exclusive "Assembly Locals". They occupy simple offices.
 
 ## <span style="color:rgb(150, 255, 150)">Doctors</span>
 
@@ -118,9 +116,6 @@ Doctors are employed by the Longevity Center and the clinics. Their trade is bri
 
 Savants refer to the researchers and professors of the academy. These personnel members are the innovators, inventors and scientist of Victoria.
 
-## <span style="color:rgb(150, 255, 150)">Debt Collectors</span>
-
-The debt collectors are the main opponents to the players. They start targeting the player when the player is in debt. The higher the debt amount the faster the debt collectors identify the players.
 
 
 ## <span style="color:rgb(150, 255, 150)">Journalist</span>
@@ -132,18 +127,19 @@ Journalist gather information about everything happening in Victoria and publish
 # <span style="color:rgb(255, 230, 100)">Commoner Titles</span>
 
 
+## <span style="color:rgb(255, 230, 100)">Business Owner</span>
 
-## <span style="color:rgb(255, 230, 100)">Soldier</span>
+Business owners differ from executive in a simple way, they do not have access to the exclusive "Assembly Locals". They occupy simple offices.
 
-Soldiers function in the exact same way debt collectors do only they target criminals instead of citizens.
-
-## <span style="color:rgb(255, 230, 100)">Civil Servant</span>
-
-The Civil Servant title refers to all characters working in public venues such as, the museum and the libraries.
 
 ## <span style="color:rgb(255, 230, 100)">Merchant</span>
 
 The Merchant title is given to any Victorian Citizen who works for a market, or a store. Whoever sells consumer goods is a merchant.
+
+
+## <span style="color:rgb(255, 230, 100)">Civil Servant</span>
+
+The Civil Servant title refers to all characters working in public venues such as, the museum and the libraries.
 
 
 ## <span style="color:rgb(255, 230, 100)">Trades Worker</span>
@@ -155,6 +151,10 @@ The Trade Workers title is given to all employees of workshops. Whether its wood
 
 The Employee title is given to those who work for businesses found all over Victoria. Commercial and public venues.
 Victorians working in restaurants, the theatre, bars, hostels, the parks etc.
+
+
+## <span style="color:rgb(255, 230, 100)">Apprentice</span>
+
 
 
 
@@ -176,7 +176,18 @@ Beggars, are members of the underclass not partaking in criminal activity. This 
 
 
 
+# <span style="color:rgb(255, 5, 150)">Law Enforcement Titles</span>
+
+These titles are additional people in society. They do not operate like any of the other NPC. They don't have wallets, assets, affinities or any of that. They simply target the player when a rule is broken.
 
 
 
+## <span style="color:rgb(255, 5, 150)">Debt Collectors</span>
 
+The debt collectors are the main opponents to the players. They start targeting the player when the player is in debt. The higher the debt amount the faster the debt collectors identify the players.
+
+
+
+## <span style="color:rgb(255, 5, 150)">Soldier</span>
+
+Soldiers function in the exact same way debt collectors do only they target criminals instead of citizens.
