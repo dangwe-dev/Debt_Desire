@@ -198,7 +198,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -363,10 +363,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "098b87f7dcefdf35",
+  "active": "70935948a2c8e6f2",
   "lastOpenFiles": [
-    "World/Systems/Economy/Economy Landscape/Commerce.md",
     "World/Systems/Society/Hierarchy/Status & Titles.md",
+    "World/Systems/Economy/Economy Landscape/Commerce.md",
     "World/Systems/Environment/Weather Impact.md",
     "World/Systems/Society/Citizens/Age Groups.md",
     "World/Systems/Economy/Entities/Institutions.md",

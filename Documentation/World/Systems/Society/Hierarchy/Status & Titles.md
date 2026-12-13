@@ -122,6 +122,7 @@ Savants refer to the researchers and professors of the academy. These personnel 
 
 Journalist gather information about everything happening in Victoria and publish their articles. The newspaper is delivered at the beginning of every day. 
 
+## <span style="color:rgb(150, 255, 150)">Student</span>
 
 
 # <span style="color:rgb(255, 230, 100)">Commoner Titles</span>
@@ -151,6 +152,11 @@ The Trade Workers title is given to all employees of workshops. Whether its wood
 
 The Employee title is given to those who work for businesses found all over Victoria. Commercial and public venues.
 Victorians working in restaurants, the theatre, bars, hostels, the parks etc.
+
+## <span style="color:rgb(255, 230, 100)">Servant</span>
+
+
+## <span style="color:rgb(255, 230, 100)">Student</span>
 
 
 ## <span style="color:rgb(255, 230, 100)">Apprentice</span>
