@@ -17,7 +17,7 @@ The Biome types are;
 
 This biome represents wide meadows and extensive agricultural acreage. Fields are mainly used for agricultural purposes. Hence its industry obligations point to industries who rely on agricultural products.
 
-#### Fields Industry Obligations
+#### Fields =={blue}Industry Obligations==
 
 ##### - Agriculture
 ##### - Food Processing
@@ -29,7 +29,7 @@ This biome represents wide meadows and extensive agricultural acreage. Fields ar
 
 This biome,is mostly used to breed animals and for farming. So its industry obligations have to do with industries relying on animal products.
 
-#### Pastures Industry Obligations
+#### Pastures =={blue}Industry Obligations==
 
 ##### - Food Processing
 ##### - Leather
@@ -39,7 +39,7 @@ This biome,is mostly used to breed animals and for farming. So its industry obli
 
 Forests are a great source of foods, fruits and a variety of plants but mainly they provide wood. The forest biome's industry obligations are straight forward. They point to wood productions and food.
 
-#### Forests Industry Obligations
+#### Forests =={blue}Industry Obligations==
 ##### - Food Processing
 ##### - Forestry
 
@@ -48,7 +48,7 @@ Forests are a great source of foods, fruits and a variety of plants but mainly t
 
 This biome is the backbone of Victorian economy. Its mountain like regions where mining and excavating takes place aliment the energy sector and this sector is the sector in which the player operates. Furthermore Highlands are the biomes with the most financial success overall. The basin in which the city is located implies heavy amounts of mines.
 
-#### Highlands Industry Obligations
+#### Highlands =={blue}Industry Obligations==
 
 ##### - Mining
 ##### - Metals
@@ -59,7 +59,7 @@ This biome is the backbone of Victorian economy. Its mountain like regions where
 
 This biome, is where the fishing and diving takes place. The biome contains water and sand and so the industry obligations linear in logic
 
-#### Waters Industry Obligations
+#### Waters =={blue}Industry Obligations==
 
 ##### - Fish
 ##### - Glass
@@ -69,7 +69,7 @@ This biome, is where the fishing and diving takes place. The biome contains wate
 
 This biome is home to minerals and other resources you can find in humid lands.
 
-#### Wetlands Industry Obligations
+#### Wetlands =={blue}Industry Obligations==
 
 ##### - Ceramics
 ##### - Mining

@@ -1,4 +1,4 @@
-
+	
 Every generated family in Victoria follows a certain set of rules. These rules allow the system to assign titles comfortably and to make family demography consistently varied. 
 
 ## HEADS

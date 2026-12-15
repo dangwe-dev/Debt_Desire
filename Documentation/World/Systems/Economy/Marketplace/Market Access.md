@@ -39,7 +39,7 @@
 
 | INDUSTRY             | COMMERCE SECTOR                                       |
 | -------------------- | ----------------------------------------------------- |
-| Food                 | - Markets<br>- Public Venues                          |
+| Food Processing      | - Markets<br>- Public Venues                          |
 | Textile              | - Markets<br>- Stores                                 |
 | Leather              | - Markets<br>- Stores                                 |
 | Woodcraft            | - Workshops                                           |

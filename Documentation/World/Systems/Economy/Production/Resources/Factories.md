@@ -8,3 +8,8 @@ Many factories exist in the world as assets for organizations to own. Their impa
 ## Role
 
 Factories are the main source of supply for the commercial entities in the game. Every market, store, workshop etc. Will get their main source of supply from factories.
+
+
+## Factory Count
+
+There must be a minimum of 60 factories per game. The game starts with this 0 factories baseline. To distribute the factories, the 17 industries where factories exist get assigned at baseline 2 instances of factories at the beginning of the game. Then, every factory gets a 5% weight with the exception of fuel who gets 20%. The distribution then goes on until 60 is reached.
