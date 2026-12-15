@@ -192,8 +192,8 @@
               "state": {
                 "file": "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
                 "viewState": {
-                  "x": 555,
-                  "y": -915,
+                  "x": 677.4886131548101,
+                  "y": -792.5115100776341,
                   "zoom": -1.013669753974372
                 }
               },
@@ -201,8 +201,7 @@
               "title": "Commodity Dependencies"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -369,10 +368,11 @@
   },
   "active": "a531b01a5c35cdef",
   "lastOpenFiles": [
-    "World/Systems/Economy/Production/Industry/Functions of Industry.md",
+    "World/Systems/Economy/Marketplace/Market Access.md",
     "World/Systems/Economy/FLOW/Industry Obligations.md",
     "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
-    "World/Systems/Economy/Marketplace/Market Access.md",
+    "World/Systems/Economy/Economy Landscape/Commerce.md",
+    "World/Systems/Economy/Production/Industry/Functions of Industry.md",
     "World/Systems/Economy/Production/Industry/Industry List.md",
     "World/Systems/Economy/Production/Resources/Factories.md",
     "World/Systems/Economy/Banking/Assets.md",
@@ -383,7 +383,6 @@
     "World/Systems/Economy/Production/Resources/Biomes.md",
     "World/Systems/Society/Citizens/Title Distribution.md",
     "World/Systems/Economy/FLOW/Flow of Currency.md",
-    "World/Systems/Economy/Economy Landscape/Commerce.md",
     "World/Systems/Society/Hierarchy/Status & Titles.md",
     "World/Systems/Society/Citizens/Age Groups.md",
     "World/Systems/Society/Demography/Family Dynamics.md",
