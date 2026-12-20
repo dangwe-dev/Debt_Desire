@@ -6,7 +6,7 @@
       {
         "id": "80ebfabfa1c687d1",
         "type": "tabs",
-        "dimension": 46.67258207630878,
+        "dimension": 47.24933451641527,
         "children": [
           {
             "id": "45bfd97ea4678855",
@@ -42,12 +42,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Economy/FLOW/Tags.md",
+                "file": "World/Systems/Economy/FLOW/Tag Functions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tags"
+              "title": "Tag Functions"
             }
           },
           {
@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Economy/Production/Industry/Industry List.md",
+                "file": "World/Systems/Crafting/Alchemy Materials.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Industry List"
+              "title": "Alchemy Materials"
             }
           },
           {
@@ -93,12 +93,12 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       },
       {
         "id": "936659d519d44bb0",
         "type": "tabs",
-        "dimension": 53.32741792369122,
+        "dimension": 52.75066548358473,
         "children": [
           {
             "id": "78cbb5ed222024ca",
@@ -120,12 +120,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Systems/Economy/Production/Industry/Functions of Industry.md",
+                "file": "World/Systems/Crafting/Alchemy Process.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Functions of Industry"
+              "title": "Alchemy Process"
             }
           },
           {
@@ -369,9 +369,18 @@
   },
   "active": "456df2cb4423508d",
   "lastOpenFiles": [
-    "World/Systems/Economy/Marketplace/Market Access.md",
-    "World/Systems/Economy/FLOW/Tags.md",
+    "World/Systems/Crafting/Alchemy Materials.md",
     "World/Systems/Economy/FLOW/Industry Obligations.md",
+    "World/Systems/Economy/Banking/Ratings.md",
+    "World/Systems/Crafting/Alchemy Process.md",
+    "World/Systems/Crafting",
+    "World/Systems/Economy/FLOW/Tag Functions.md",
+    "World/Systems/Economy/Banking/Quality Values.md",
+    "World/Systems/Economy/Production/Resources/Factories.md",
+    "World/Systems/Economy/Production/Industry/Functions of Industry.md",
+    "World/Systems/Economy/Production/Industry/Industry List.md",
+    "World/Systems/Economy/FLOW/Flow of Currency.md",
+    "World/Systems/Economy/Marketplace/Market Access.md",
     "World/Systems/Society/Demography/Population Composition.md",
     "World/Systems/Society/Demography/Community Profiles.md",
     "World/Systems/Society/Citizens/Age Groups.md",
@@ -379,23 +388,15 @@
     "World/Systems/Economy/Entities/Public Venues.md",
     "World/Systems/Economy/FLOW/Commodity Dependencies.canvas",
     "World/Systems/Economy/Economy Landscape/Commerce.md",
-    "World/Systems/Economy/Production/Industry/Functions of Industry.md",
-    "World/Systems/Economy/Production/Industry/Industry List.md",
-    "World/Systems/Economy/Production/Resources/Factories.md",
     "World/Systems/Economy/Banking/Assets.md",
-    "World/Systems/Economy/Banking/Quality Values.md",
-    "World/Systems/Economy/Banking/Ratings.md",
     "World/Systems/Environment/Weather.md",
     "World/Systems/Economy/Production/Resources/Estates.md",
     "World/Systems/Economy/Production/Resources/Biomes.md",
     "World/Systems/Society/Citizens/Title Distribution.md",
-    "World/Systems/Economy/FLOW/Flow of Currency.md",
     "World/Systems/Society/Hierarchy/Status & Titles.md",
     "World/Systems/Society/Demography/Family Dynamics.md",
     "World/Systems/Environment/Weather Impact.md",
     "World/Systems/Economy/Entities/Institutions.md",
-    "World/Systems/Economy/Economy Landscape/Organizations.md",
-    "World/Systems/Economy/Entities/Named Infrastructures.md",
     "World/Systems/Economy/Production/X_Dollar Map.canvas",
     "Untitled.canvas",
     "download (13).jpg",
@@ -408,7 +409,6 @@
     "World/Concept/Vision",
     "World/Concept",
     "World/Systems/Economy/Banking",
-    "World/Systems/Society/Citizens/Untitled",
     "Primary_Sector_Chart.canvas",
     "Economy Mapping/Untitled.canvas"
   ]

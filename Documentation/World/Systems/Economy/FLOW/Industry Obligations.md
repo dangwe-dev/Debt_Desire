@@ -10,7 +10,7 @@ A obligation is the incarnation of an industry's entire set of functions.
 The purpose of the obligation is to track the flow of currency and goods across the economy. The resources in the city are simplified to facilitate the economy structure of the game. There is no practical value in identifying every individual resource. The existing practical value that can be used within the project is the number of industries in Victoria. Hence these industries are given actors that can track whatever is produced in the world.
 These actors are the Industry Obligations. 
 
-## [[Tags]]
+## Tags
 
 Tags, are taken from the "roles" in [[Functions of Industry]].
 If an obligation has a "Producer" tag, it means this obligation generates something.
@@ -18,7 +18,9 @@ suppliers tags output, manufacturer tags receive, distributor and service tags m
 
 ##### Every Instance of an Industry Obligation, has its own parameters. Intrinsically, its the same. The tags on the obligation are constant so they cannot change but the value of the obligation instance can. 
 
-##### Though the tags cannot change, they can be inactive. Tag activity is also a constant. 
+##### Though the tags cannot change, they can be inactive. Tag activity is also a constant.
+
+=={purple}##### See [[Tag Functions]] for "Tag Logic"==
 
 
 ### INDUSTRY OBLIGATION TABLE

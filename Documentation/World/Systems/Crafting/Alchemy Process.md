@@ -1,0 +1,1 @@
+Here will be described the adapted 7 steps of alchemy for my game.
