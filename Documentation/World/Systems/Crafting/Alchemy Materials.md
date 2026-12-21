@@ -12,11 +12,11 @@ The natural resources, are elements who don't need to be transformed. You can us
 Mana ores are the main component of the Debt & Desire game. They are the main ingredient needed to create the mana stone. Ores can be bought or found. They hold decent value because they are used in the creation of magic artifacts. The players, are the inventors of the mana stone and this stone is created through alchemy. Mana ores emerge after permeation when regular ores get it with a sufficient amount of Majie, the Majie fuses with the ore and the ore becomes known as mana ore.
 ## Chaos Crystals
 
-Chaos Crystals are mainly used to store mana essence. This essence, is already contained within mana crystals. The crystals inherited its name due to its crystallization process. When It Permeates, chaos energy slowly falls alongside mana and dust. The concentration of chaos energy creates chaos crystals.  The energy capacity of the chaos crystals allow them to retain energy infused in them. Through resonance, the energy stored can be recuperated. Thus chaos crystals are used in alchemy as they allow the storage of mana essence.  
+Chaos Crystals are mainly used to store mana essence. A certain amount of essence resides within a chaos crystal at its birth. The crystallization process of chaos crystals traps mana essence inside of its body. The crystals inherited its name due to its crystallization process. When the weather Permeates, chaos energy slowly falls alongside mana and dust. The concentration of chaos energy residue on mineral rich grounds creates chaos crystals over time. The energy capacity of the chaos crystals allow them to retain energy infused in them up to a point. Through resonance, the energy stored can be extracted. Thus chaos crystals are used in alchemy as they allow the storage of mana essence.  
 
 ## Mana Powder
 
-Mana powder is simply Majie. When it permeates, majie falls to the ground. A vast amount of majie is called mana powder.
+Mana powder is simply Majie. When the weather permeates, majie falls to the ground. A vast amount of majie is called mana powder.
 
 ## Coal
 
@@ -29,7 +29,9 @@ Coal is used as a source of energy and is the weak fuel energy the player seeks 
 
 ## Mana Essence
 
-Mana essence is simply the alchemy result of infusing mana powder into chaos crystals. When done successfully the crystal maintains a stable energy within itself and this energy can then be infused into magical objects.
+Mana essence is simply the energy contained in mana powder, chaos crystals, and any kind of mana derived resource. By extracting the energy in mana powder and trapping it inside chaos crystals, mana essence is created When done successfully the crystal maintains a stable energy within itself and can be used as a power source for magical artefacts and objects. 
+
+this energy can then be infused into magical objects.
 
 ## Mana Infused Water
 
