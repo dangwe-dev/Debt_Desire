@@ -341,7 +341,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World/Systems/Crafting/Alchemy Materials.md",
+                "file": "World/Systems/Crafting/Alchemy Process.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -368,7 +368,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "1194e83f4c3f4f43",
+  "active": "456df2cb4423508d",
   "lastOpenFiles": [
     "World/Systems/Crafting/Alchemy Materials.md",
     "World/Systems/Crafting/Alchemy Tools.md",
