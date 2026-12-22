@@ -280,7 +280,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "World/Systems/Society/Hierarchy/Status & Titles.md",
+                "file": "World/Systems/Crafting/Alchemy Process.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -341,6 +341,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "World/Systems/Crafting/Alchemy Materials.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -349,12 +350,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -367,10 +368,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "418f7c51828fc2e3",
+  "active": "1194e83f4c3f4f43",
   "lastOpenFiles": [
-    "World/Systems/Crafting/Alchemy Process.md",
     "World/Systems/Crafting/Alchemy Materials.md",
+    "World/Systems/Crafting/Alchemy Tools.md",
+    "World/Systems/Crafting/Alchemy Process.md",
     "World/Systems/Economy/FLOW/Industry Obligations.md",
     "World/Systems/Economy/Banking/Ratings.md",
     "World/Systems/Crafting",
@@ -396,7 +398,6 @@
     "World/Systems/Society/Hierarchy/Status & Titles.md",
     "World/Systems/Society/Demography/Family Dynamics.md",
     "World/Systems/Environment/Weather Impact.md",
-    "World/Systems/Economy/Entities/Institutions.md",
     "World/Systems/Economy/Production/X_Dollar Map.canvas",
     "Untitled.canvas",
     "download (13).jpg",
